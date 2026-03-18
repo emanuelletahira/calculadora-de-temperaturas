@@ -38,5 +38,5 @@ const media = calculoTemperatura(temperaturas)
 const situacao = verificarGraus(media)
 const acimaDe25 = verAcimaDe25(temperaturas);
 console.log(media)
-console.log(situacao)+
+console.log(situacao)
 console.log("Existem", acimaDe25, "temperaturas acima de 25°C")
